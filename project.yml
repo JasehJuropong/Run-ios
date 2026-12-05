@@ -1,0 +1,20 @@
+name: MindRun
+options:
+  deploymentTarget:
+    iOS: '16.0'
+targets:
+  MindRun:
+    type: application
+    platform: iOS
+    sources: [MindRun]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.mindrun
+        SWIFT_VERSION: '5.0'
+    info:
+      path: Info.plist
+      properties:
+        CFBundleDisplayName: MIND RUN
+        UILaunchScreen: {}
+        NSLocationWhenInUseUsageDescription: 러닝 거리 측정을 위해 위치를 사용합니다.
+        UIBackgroundModes: [location]
